@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 314" font-family="Arial,sans-serif" font-size="21" fill="#eee">
+<title>Пример алгоритма · 19:00–21:00 UTC</title>
+<rect width="640" height="314" fill="#151515"/>
+<text x="24" y="38">Пример алгоритма</text><text x="612" y="38" text-anchor="end" fill="#aaa">UTC</text>
+<rect x="350" y="91" width="172" height="148" fill="#ff622e" opacity=".1"/>
+<path d="M178 91v148" stroke="#424242"/><text x="178" y="77" text-anchor="middle" fill="#bbb" font-size="18">17:00</text>
+<path d="M264 91v148" stroke="#424242"/><text x="264" y="77" text-anchor="middle" fill="#bbb" font-size="18">18:00</text>
+<path d="M350 91v148" stroke="#424242"/><text x="350" y="77" text-anchor="middle" fill="#bbb" font-size="18">19:00</text>
+<path d="M436 91v148" stroke="#424242"/><text x="436" y="77" text-anchor="middle" fill="#bbb" font-size="18">20:00</text>
+<path d="M522 91v148" stroke="#424242"/><text x="522" y="77" text-anchor="middle" fill="#bbb" font-size="18">21:00</text>
+<path d="M608 91v148" stroke="#424242"/><text x="608" y="77" text-anchor="middle" fill="#bbb" font-size="18">22:00</text>
+<text x="24" y="122">Игрок 1</text><path d="M264 115h258" stroke="#c7c7c7" stroke-width="14"/><path d="M350 115h172" stroke="#ff622e" stroke-width="14"/>
+<text x="24" y="172">Игрок 2</text><path d="M350 165h258" stroke="#c7c7c7" stroke-width="14"/><path d="M350 165h172" stroke="#ff622e" stroke-width="14"/>
+<text x="24" y="222">Игрок 3</text><path d="M178 215h344" stroke="#c7c7c7" stroke-width="14"/><path d="M350 215h172" stroke="#ff622e" stroke-width="14"/>
+<path d="M24 253H616" stroke="#444"/><text x="24" y="291">Свободны все трое</text><text x="616" y="291" text-anchor="end" fill="#ff7648">19:00 – 21:00</text></svg>
