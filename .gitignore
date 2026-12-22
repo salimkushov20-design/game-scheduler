@@ -1,0 +1,42 @@
+# Secrets and machine configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*.json
+secrets*.json
+
+# Python
+.venv*/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage*
+htmlcov/
+.tox/
+
+# Local data and logs
+*.db*
+*.sqlite*
+*.sql
+*.ics
+*.log
+*.tmp
+tmp*/
+*.bak
+*.swp
+*~
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
